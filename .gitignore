@@ -3,3 +3,7 @@
 
 # Built images
 */carya
+
+# Build output
+/teabag
+/dist/
